@@ -1,0 +1,22 @@
+{
+  "layer": "EXECUTION",
+  "version": "l4-v1",
+  "gates": {
+    "gate_00": { "blocking": true, "retries": 0, "timeoutMs": 5000 },
+    "gate_01": { "blocking": true, "retries": 1, "timeoutMs": 15000 },
+    "gate_02": { "blocking": true, "retries": 2, "timeoutMs": 8000 },
+    "gate_03": { "blocking": true, "retries": 1, "timeoutMs": 5000 },
+    "gate_04": { "blocking": true, "retries": 0, "timeoutMs": 12000 },
+    "gate_05": { "blocking": true, "retries": 1, "timeoutMs": 60000 },
+    "gate_06": { "blocking": true, "retries": 0, "timeoutMs": 10000 }
+  },
+  "rules": {
+    "simulationHardened": true,
+    "pqcMandatory": true,
+    "nonceManagedByRuntime": true,
+    "valueThresholdUsd": 50000,
+    "mevPrivateThresholdEth": 0.05,
+    "maxInFlightTx": 3,
+    "stuckTimeoutMs": 30000
+  }
+}

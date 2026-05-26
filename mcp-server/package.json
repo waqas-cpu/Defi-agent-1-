@@ -1,0 +1,21 @@
+{
+  "name": "@defi-agent/agentic-ide-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing Layer 1–4 tools via local HTTP proxies",
+  "type": "module",
+  "bin": { "agentic-defi-mcp": "./dist/index.js" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

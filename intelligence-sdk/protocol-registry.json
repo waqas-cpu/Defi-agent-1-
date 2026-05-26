@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "chains": {
+    "1": {
+      "uniswap-v3-router": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+      "aave-pool-v3": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2"
+    }
+  },
+  "protocols": [
+    {
+      "id": "uniswap-v3",
+      "name": "Uniswap V3",
+      "auditCount": 5,
+      "defaultTvlUsd": 2500000000
+    },
+    {
+      "id": "aave-v3",
+      "name": "Aave V3",
+      "auditCount": 4,
+      "defaultTvlUsd": 8000000000
+    }
+  ]
+}

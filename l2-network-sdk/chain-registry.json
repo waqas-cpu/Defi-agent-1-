@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "chains": {
+    "zksync_sepolia": {
+      "componentId": "l2-zks",
+      "chainId": 300,
+      "viemChain": "zksyncSepoliaTestnet",
+      "rpcEnv": "ZKSYNC_RPC_URL",
+      "paymasterEnv": "PAYMASTER_ADDR",
+      "maxFeeUsd": 0.001,
+      "softFinalityMs": 1000
+    },
+    "zksync_era": {
+      "componentId": "l2-zks",
+      "chainId": 324,
+      "viemChain": "zksync",
+      "rpcEnv": "ZKSYNC_RPC_URL",
+      "paymasterEnv": "PAYMASTER_ADDR",
+      "maxFeeUsd": 0.001,
+      "softFinalityMs": 1000
+    },
+    "arbitrum_sepolia": {
+      "componentId": "l2-arb",
+      "chainId": 421614,
+      "viemChain": "arbitrumSepolia",
+      "seqEnv": "ARB_SEQ_URL",
+      "rpcEnv": "ARB_RPC_URL",
+      "fallbackRpcEnv": "ARBITRUM_RPC_URL",
+      "maxFeeUsd": 0.05,
+      "fraudProofDays": 7
+    },
+    "arbitrum_one": {
+      "componentId": "l2-arb",
+      "chainId": 42161,
+      "viemChain": "arbitrum",
+      "seqEnv": "ARB_SEQ_URL",
+      "rpcEnv": "ARB_RPC_URL",
+      "fallbackRpcEnv": "ARBITRUM_RPC_URL",
+      "maxFeeUsd": 0.05,
+      "fraudProofDays": 7
+    }
+  },
+  "arbNativeProtocols": ["uniswap-v3", "aave-v3", "gmx"],
+  "bridgeMatrix": {
+    "programmable_message": "ccip",
+    "usdc": "cctp",
+    "trustless_deposit": "native",
+    "fast_liquidity": "across"
+  }
+}
