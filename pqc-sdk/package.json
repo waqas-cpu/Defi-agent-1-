@@ -1,0 +1,36 @@
+{
+  "name": "@defi-agent/pqc-sdk",
+  "version": "1.0.0",
+  "description": "Layer 3 Post-Quantum Cryptography SDK — ML-DSA, ML-KEM, SLH-DSA, ZK compliance for Agentic IDE",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "circuits"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start:proxy": "node --env-file=../.env --import tsx src/bin/start-proxy.ts"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@noble/hashes": "^1.8.0",
+    "@noble/post-quantum": "^0.6.1",
+    "viem": "^2.21.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.22.3",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,29 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+**/.env
+!**/.env.example
+
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+.vite/
+
+# PQC keystore (generated locally)
+pqc-sdk/.keystore/
+**/.keystore/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# MCP local config (use cursor-mcp.example.json)
+mcp-server/cursor-mcp.json

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "agentic-defi": {
+      "command": "node",
+      "args": ["E:/Defi agent 1/layer 2/mcp-server/dist/index.js"],
+      "env": {
+        "LAYER1_URL": "http://127.0.0.1:8787",
+        "LAYER2_URL": "http://127.0.0.1:8788",
+        "LAYER3_URL": "http://127.0.0.1:8789",
+        "LAYER4_URL": "http://127.0.0.1:8790",
+        "DEFAULT_CHAIN_ID": "421614"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "networks": {
+    "ethereum_sepolia": {
+      "chainId": 11155111,
+      "name": "Ethereum Sepolia",
+      "rpcEnv": "ETH_RPC_URL",
+      "routerEnv": "ROUTER_ETHEREUM_SEPOLIA",
+      "finalityMs": 12000,
+      "tokens": {
+        "WETH": "0x7b79995e5f793Ae965ed06750Db7637d7edEBEE9",
+        "USDC": "0x1c7D4B196Cb0C7B92edC836Dccda8801e742B8a9"
+      },
+      "contracts": {
+        "uniswap-v3-router": "0x0BF3dE8c5D3e8A2B34D2BEeB17ABfCeBaf363A59",
+        "aave-pool-v3": "0x0000000000000000000000000000000000000000"
+      }
+    },
+    "arbitrum_sepolia": {
+      "chainId": 421614,
+      "name": "Arbitrum Sepolia",
+      "rpcEnv": "ARBITRUM_RPC_URL",
+      "routerEnv": "ROUTER_ARBITRUM_SEPOLIA",
+      "finalityMs": 250,
+      "tokens": {
+        "WETH": "0x980B62Da83eD95784aB27C84f6fe56769D883b28",
+        "USDC": "0x75faf114eafb1BDbe2F6b3CbA1F3a5b4e5b4e5b4"
+      },
+      "contracts": {
+        "uniswap-v3-router": "0x2a9C5afB0d0e4BAb2BCdaE109EC4b0c4Be15a165",
+        "aave-pool-v3": "0x0000000000000000000000000000000000000000"
+      }
+    },
+    "zksync_sepolia": {
+      "chainId": 300,
+      "name": "zkSync Era Sepolia",
+      "rpcEnv": "ZKSYNC_RPC_URL",
+      "routerEnv": "ROUTER_ZKSYNC_SEPOLIA",
+      "finalityMs": 1000,
+      "tokens": {
+        "WETH": "0x5C221E776246B897BcD6A8b132FdA6CbCe7a5eF",
+        "USDC": "0x2a0000000000000000000000000000000000000000"
+      },
+      "contracts": {
+        "uniswap-v3-router": "0xA1fdA8aa9A8C4b945C45aD30647b01f07D7A0B16",
+        "aave-pool-v3": "0x0000000000000000000000000000000000000000"
+      }
+    }
+  },
+  "protocols": {
+    "uniswap-v3": { "type": "dex", "feeTier": 500 },
+    "aave-v3": { "type": "lending" }
+  }
+}

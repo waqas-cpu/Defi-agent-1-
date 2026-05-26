@@ -1,0 +1,31 @@
+{
+  "name": "defi-agent-layer2-workspace",
+  "private": true,
+  "scripts": {
+    "build:all": "npm run build --prefix intelligence-sdk && npm run build --prefix simulation-sdk && npm run build --prefix l2-network-sdk && npm run build --prefix pqc-sdk && npm run build --prefix execution-sdk && npm run build --prefix mcp-server && npm run build --prefix api-gateway",
+    "test:all": "npm run test:unit --prefix intelligence-sdk && npm run test:unit --prefix simulation-sdk && npm run test:unit --prefix l2-network-sdk && npm run test:unit --prefix pqc-sdk && npm run test:unit --prefix execution-sdk",
+    "verify:env": "npx tsx scripts/verify-env.ts",
+    "verify:all": "npx tsx scripts/verify-all-pipelines.ts",
+    "verify:l2-network": "npx tsx scripts/verify-l2-network-pipeline.ts",
+    "start:l2net": "npm run start:proxy --prefix l2-network-sdk",
+    "verify:simulation": "npx tsx scripts/verify-simulation-pipeline.ts",
+    "verify:pqc": "npx tsx scripts/verify-pqc-pipeline.ts",
+    "verify:execution": "npx tsx scripts/verify-execution-pipeline.ts",
+    "verify:mcp-l1": "npx tsx scripts/verify-mcp-layer1.ts",
+    "verify:mcp-proxies": "npx tsx scripts/verify-mcp-proxies.ts",
+    "verify:api-gateway": "npx tsx scripts/verify-api-gateway.ts",
+    "start:api": "npm run start --prefix api-gateway",
+    "check:execution-mock": "npx tsx scripts/check-execution-mock-wallet.ts",
+    "test:e2e": "npx tsx scripts/l1-l2-e2e.ts",
+    "test:e2e:full": "npx tsx scripts/l1-l2-l3-e2e.ts",
+    "start:l1": "npm run start:proxy --prefix intelligence-sdk",
+    "start:l2": "npm run start:proxy --prefix simulation-sdk",
+    "start:l3": "npm run start:proxy --prefix pqc-sdk",
+    "start:l4": "npm run start:proxy --prefix execution-sdk",
+    "test:e2e:stack": "npx tsx scripts/l1-l2-l3-l4-e2e.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.3",
+    "viem": "^2.21.0"
+  }
+}

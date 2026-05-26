@@ -1,0 +1,37 @@
+{
+  "layer1": {
+    "gate1": {
+      "model": "llama-3.3-70b-versatile",
+      "maxStrategyLength": 8000,
+      "promptInjectionGuard": true,
+      "defaultSlippage": 0.005
+    },
+    "gate3": {
+      "maxSteps": 5,
+      "confidenceThreshold": 0.85,
+      "toolTimeoutMs": 2000,
+      "models": {
+        "reasoning": "llama-3.3-70b-versatile",
+        "fallback": "llama-3.3-70b-versatile"
+      }
+    },
+    "gate4": {
+      "sources": ["pyth", "chainlink", "uniswap-v3-twap"],
+      "maxStalenessMs": 10000,
+      "transport": "polling",
+      "cacheTtlMs": 1000
+    },
+    "gate5": {
+      "slippageMax": 0.005,
+      "minTvlUsd": 10000000,
+      "minAudits": 2,
+      "healthFactorMin": 1.5,
+      "mevToleranceEth": 0.1,
+      "highValueThresholdUsd": 50000
+    },
+    "gate6": {
+      "bundleVersion": "l1-v1",
+      "includeReasoningTrace": true
+    }
+  }
+}
